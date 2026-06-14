@@ -1,0 +1,28 @@
+1. IN-SCOPE FUNCTIONAL MODULES
+The freelancer must build exactly six operational modules conforming to these definitions:
+
+* Module 1: Customer & Session Initialization
+  An interactive initialization view providing a simulated role assignment. It must support Guest access paths and a Store Manager entry route guard. It must initialize core session parameters in a local state tracking array.
+
+* Module 2: The Café Dashboard / Player Portal
+  A centralized heads-up-display (HUD) interface tracking numerical parameters. The view must dynamically update real-time player gold values, highest achieved scores, active decorative purchases, and connection status parameters. The canvas viewport must fit fluidly into width thresholds from 320 pixels up to 1920 pixels without layout clip errors.
+
+* Module 3: Active Customer Queue & Patience Management
+  An automated, asynchronous spawn loop executing a customer generation engine. Each generated entity must render with a visual percentage tracking container. The tracker must drop numerically by fixed intervals per second until it hits zero or the order is confirmed.
+
+* Module 4: Recipe Crafting & Validation Engine
+  An interactive cooking assembly section featuring individual component input actions. The engine must collect sequential user clicks inside a temporary runtime array. The resulting collection must evaluate directly against a static recipe matching dictionary.
+
+* Module 5: Decoration Shop & Customization System
+  An exchange shop screen displaying purchasable assets. Players can spend custom currency reserves to buy design additions. Purchasing an item modifies layout properties and draws the new asset into the game interface instantly.
+
+* Module 6: Manager Metrics Panel (Analytics UI)
+  A password-guarded data panel displaying operational performance indicators. The screen must show the historical maximum score value, total successfully served drinks, total customer departures due to timer exhaustion, and a database deletion button.
+
+2. EXPLICITLY OUT-OF-SCOPE ELEMENTS
+Features outside this list must not be built:
+* Server-Side Infrastructure: No remote database frameworks (such as MongoDB, MySQL, or Firebase) can be integrated.
+* Network Layer Operations: No real-time server connections, WebSockets, or multi-client communications are permitted.
+* Monetary Gateways: No transactional processing systems or external payment APIs may be linked.
+* 3D Environments or Native Packaging: No three-dimensional assets, character rigging configurations, or native mobile application wrappers (iOS or Android) are required. All assets must operate within a 2D web viewport.
+================================================================================

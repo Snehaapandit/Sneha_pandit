@@ -1,0 +1,23 @@
+1. PROJECT OVERVIEW
+Kawaii Café Tycoon is a web-based, 2D time-management and cozy cooking simulation game. Players operate a virtual storefront where they fulfill structured beverage and dessert recipes for an incoming queue of automated customers. This project provides a standardized framework to evaluate a developer's competency in writing functional vanilla JavaScript state machines, handling asynchronous timing intervals, manipulating the document object model (DOM), and establishing persistent client-side data stores.
+
+2. LOGICAL DESIGN OBJECTIVES
+The target deliverable is an independent web application built with HTML5, CSS3, and ECMAScript 6 (ES6) JavaScript. The software must parse user inputs against static recipe arrays, execute automated decrementing tracking clocks for each active customer, maintain an operational economy with gold balance values, and support a storefront modification upgrade layout. The final delivery must serve as an accurate template for frontend logic and layout evaluation.
+
+3. TECH STACK LIMITATIONS
+The code must execute entirely within client-side browser environments under these rules:
+* Frontend Structure: HTML5 utilizing standard structural tags (div, button, nav, section, main).
+* Visual Styling: CSS3 layout frameworks restricted to Flexbox and Grid properties. All primary color variables must be declared in the :root selector.
+* Interactive Engine: Vanilla JavaScript (ES6+ features). External compilation modules, runtime frameworks, or wrapper libraries are barred.
+* State Persistence: Web Storage API via the window.localStorage interface.
+* Target Asset Maps: Local static vector maps (SVG) or pixel layouts (PNG) alongside native web-audio vectors.
+
+4. INITIAL AUTHORIZED SCOPE ENVELOPE
+The game engine is strictly authorized to implement six technical pillars:
+* User configuration simulation handling two baseline access states.
+* A player head-up-display (HUD) canvas monitoring gold and numerical score metrics.
+* An asynchronous customer generation queue running individual time-decay limits.
+* An interactive recipe assembly board using ingredient array checking loops.
+* A decoration shop allowing players to exchange gold points for visible interface elements.
+* A management dashboard displaying historical performance counts and cache controls.
+================================================================================
