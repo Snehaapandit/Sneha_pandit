@@ -1,0 +1,28 @@
+The JavaScript source code initializes a constant data dictionary mapping named exactly MASTER_RECIPES.
+The MASTER_RECIPES code configuration contains an array for boba_tea that matches exactly milktea, tapioca_pearls, and ice_shards.
+The MASTER_RECIPES code configuration contains an array for strawberry_cake that matches exactly sponge_cake_base, sweet_cream, and fresh_strawberry.
+The JavaScript application manages active customer tracking entities using a dedicated array object named exactly activeCustomerQueue.
+The application code deploys an asynchronous interval loop utilizing setInterval or requestAnimationFrame hooks to manage customer entities.
+The customer clock interval calculation drops individual customer patience tracking indicators down by exactly 5% for every 1000 milliseconds of elapsed time.
+The application engine clears the corresponding customer asset tracking element from the active screen array immediately when an entity patience value reaches 0%.
+The application engine initiates a layout viewport update routine immediately when an individual customer entity patience value reaches 0%.
+The simulation calculation engine subtracts exactly 10 points from the current session tracking balance metrics when a customer patience value reaches 0%.
+The state configuration layer serializes the active session parameter data into clean text layout strings using standard browser methods.
+The local persistence engine writes the serialized text layout strings directly into a browser storage cache key named exactly CafeEngineState.
+The data layer triggers an automated synchronization write to local storage whenever a player gold modification occurs.
+The data layer triggers an automated synchronization write to local storage whenever a storefront shop update occurs.
+The game source code executes fully within client-side browser environments using native Vanilla JavaScript logic.
+The source code remains free of any external development frameworks including React, Vue, Angular, or jQuery.
+The application clears temporary transaction data variables completely without altering historical highest scores if a user executes a browser tab reload mid-session.
+The simulation completely suspends all active customer queue spawning intervals whenever a user triggers a play field pause state.
+The simulation completely suspends all running customer patience countdown timers whenever a user opens a configuration modal window interface.
+The user interface text inputs employ explicit field format validation routines that reject empty or invalid values.
+Every HTML image container tag includes structural CSS typography or color fallbacks to keep the game board playable if a resource hyperlink fails to load.
+The root design stylesheet declares the primary background canvas base color setting to match exactly hex token #FFB7B2.
+The root design stylesheet declares the layout interaction module accent container color setting to match exactly hex token #FFDAC1.
+The root design stylesheet declares the action success notification block color setting to match exactly hex token #E2F0CB.
+The root design stylesheet declares the modal interaction view overlay color setting to match exactly hex token #B5EAD7.
+The user interface viewport adapts to dimensions between 320 pixels wide up to 1920 pixels wide without displaying horizontal scroll bar breaks.
+All custom graphic sprites, ingredient icons, and backdrop maps use optimized Portable Network Graphics (.png) format or Scalable Vector Graphics (.svg) format.
+The background ambient audio loop tracks load from compressed, low-bitrate MP3 format file paths.
+28. The interface action confirmation sound cues call localized, low-latency WAV format clip attachments.
